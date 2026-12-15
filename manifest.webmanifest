@@ -1,0 +1,9 @@
+{
+  "name": "GENx City Drive",
+  "short_name": "GENx Drive",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a1520",
+  "theme_color": "#0a1520",
+  "orientation": "landscape"
+}
